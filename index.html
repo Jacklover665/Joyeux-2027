@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Célébrez l'arrivée de 2027 avec une pluie d'étincelles et de beaux vœux."
+    />
+    <meta name="theme-color" content="#090d1c" />
+    <title>Bonne année 2027 — Une nouvelle année, mille étincelles</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="celebration">
+      <div class="aurora aurora-one" aria-hidden="true"></div>
+      <div class="aurora aurora-two" aria-hidden="true"></div>
+      <canvas class="fireworks" aria-hidden="true"></canvas>
+      <img
+        class="brand-logo"
+        src="logo.jpeg"
+        alt="JBM Group — Votre partenaire en solutions informatiques"
+        width="200"
+        height="200"
+        decoding="async"
+      />
+
+      <section class="greeting" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> À tous ceux qu’on aime <span class="eyebrow-line"></span></p>
+        <h1 id="page-title">Une nouvelle année,<br /><span>mille étincelles.</span></h1>
+        <p class="intro">
+          Que 2027 vous apporte des rêves à poursuivre,<br class="desktop-break" />
+          des instants à chérir et des raisons de sourire.
+        </p>
+
+        <div class="year-wrap" aria-label="2027">
+          <span class="year">2027</span>
+          <span class="year-glow" aria-hidden="true"></span>
+        </div>
+
+        <div class="countdown" aria-live="polite" aria-atomic="true">
+          <p class="countdown-label">Le grand compte à rebours</p>
+          <div class="countdown-units" id="countdown">
+            <div class="time-unit"><span class="time-value" id="days">00</span><span class="time-label">jours</span></div>
+            <span class="time-separator" aria-hidden="true">:</span>
+            <div class="time-unit"><span class="time-value" id="hours">00</span><span class="time-label">heures</span></div>
+            <span class="time-separator" aria-hidden="true">:</span>
+            <div class="time-unit"><span class="time-value" id="minutes">00</span><span class="time-label">minutes</span></div>
+            <span class="time-separator" aria-hidden="true">:</span>
+            <div class="time-unit"><span class="time-value" id="seconds">00</span><span class="time-label">secondes</span></div>
+          </div>
+          <p class="countdown-label celebration-message" id="celebration-message" hidden>2027 est là — bonne année !</p>
+          <button class="celebrate-button open-year-button" id="open-year-button" type="button" hidden>
+            <span class="button-sparkle" aria-hidden="true">✦</span>
+            Ouvrir la porte vers 2027
+            <span class="button-sparkle" aria-hidden="true">✦</span>
+          </button>
+        </div>
+
+        <button class="celebrate-button" id="celebrate-button" type="button">
+          <span class="button-sparkle" aria-hidden="true">✦</span>
+          Lancer les festivités
+          <span class="button-sparkle" aria-hidden="true">✦</span>
+        </button>
+        <div class="action-buttons">
+          <button class="secondary-button" id="music-button" type="button" aria-pressed="false">
+            <span aria-hidden="true">♫</span>
+            <span id="music-label">Activer la musique</span>
+          </button>
+          <button class="secondary-button" id="share-button" type="button">
+            <span aria-hidden="true">↗</span>
+            Partager mes vœux
+          </button>
+        </div>
+        <p class="action-status" id="action-status" role="status" aria-live="polite"></p>
+        <textarea class="share-fallback" id="share-fallback" readonly aria-label="Vœux à copier" hidden></textarea>
+      </section>
+
+      <p class="footer-note"><span aria-hidden="true">✧</span> Que la magie vous accompagne <span aria-hidden="true">✧</span></p>
+    </main>
+    <section class="arrival-scene" id="arrival-scene" aria-labelledby="arrival-title" aria-hidden="true" hidden>
+      <img
+        class="arrival-image"
+        src="fin.jpeg"
+        alt="Feux d’artifice pour célébrer la nouvelle année 2027"
+        decoding="async"
+      />
+      <div class="arrival-caption">
+        <p>La nouvelle année est là</p>
+        <h2 id="arrival-title" tabindex="-1">Bonne année 2027 !</h2>
+      </div>
+      <div class="door-panel door-left" aria-hidden="true"><span class="door-knob"></span></div>
+      <div class="door-panel door-right" aria-hidden="true"><span class="door-knob"></span></div>
+    </section>
+  </body>
+</html>
